@@ -10,6 +10,8 @@ Welcome to the Bingo wiki!
 
 1. Casos de uso
 
+![74j22z](https://user-images.githubusercontent.com/87098611/208069615-29e39285-5175-433e-bd7f-257832c9c225.jpg)
+
 ## Diseño
 
 ### De datos
