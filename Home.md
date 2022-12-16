@@ -6,6 +6,7 @@ Welcome to the Bingo wiki!
 # Desarrollo de Software
 
 ## Análisis
+![image](https://user-images.githubusercontent.com/87098611/208068842-401067d0-a643-4a7a-8cfc-923d68876705.png)
 
 1. Casos de uso
 
