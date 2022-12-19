@@ -16,6 +16,16 @@ Welcome to the Bingo wiki!
 
 ### De datos
 ### Arquitectura
+
+1. Función Bola():
+   Array con todas las posibilidades (bolas)
+   Numero de bolas que se han sacado
+   Se escoge un numero aleatorio que tenga como máximo el numero de bolas menos el numero de bolas que se han sacado
+   Se escoge como bola la que hay en la posición del array que se ha generado
+   Se intercambia la posición que se ha sacado con la posición máximo numero de bolas menos el numero de bolas que se han sacado
+   Se suma uno al numero de bolas que se han sacado
+   Y se devuelve la bola :)
+
 ### Diseño de interfaz
 ### Diseño a nivel de componentes
 
