@@ -26,6 +26,16 @@ Welcome to the Bingo wiki!
    Se suma uno al numero de bolas que se han sacado
    Y se devuelve la bola :)
 
+2. Función Generar_Carton():
+   Se generan las posiciones bloqueadas, teniendo en cuenta que no haya ninguna columna bloqueada, y haya cuatro bloqueadas por fila
+   Por cada columna:
+     Si se esta estableciendo a partir de la segunda columna, se generan tres números aleatorios diferentes entre el 0 y el 9
+     Si no, se generan tres números aleatorios y diferentes entre el 0 y el 8
+     Se ordenan los números de menor a mayor
+     Se recorre el cartón estableciendo el valor de las casillas de la columna con el valor de la posición equivalente de los números generados de forma 
+     aleatoria siempre que esa casilla no este bloqueada, si esta bloqueada su valor se mantendrá en 0.
+   
+   
 ### Diseño de interfaz
 ### Diseño a nivel de componentes
 
